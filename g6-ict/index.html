@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>شرح إضافي - سادسة ابتدائي تكنولوجيا المعلومات - إيلاف كيدز (مسودة)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Cairo,Tahoma,sans-serif;background:#fff4ec;color:#3a2a2a;font-size:18px;line-height:1.6}
+.top{background:#7c6ff0;color:#fff;padding:14px 16px;text-align:center}.top h1{margin:0;font-size:22px;font-weight:800}.top p{margin:2px 0 0;font-size:15px}
+.wrap{max-width:760px;margin:0 auto;padding:14px}.draft{background:#fff;border:2px dashed #7c6ff0;color:#4b3fc4;border-radius:12px;padding:8px 12px;text-align:center;font-weight:700;margin-bottom:12px;font-size:15px}
+.card{background:#fff;border-radius:18px;margin:12px 0;box-shadow:0 2px 8px rgba(0,0,0,.08);overflow:hidden}
+.ch{display:block;width:100%;border:0;background:#fff;text-align:right;font-family:inherit;font-size:20px;font-weight:800;padding:14px 16px;color:#3a2a2a;cursor:pointer}
+.lessons{padding:0 12px 12px;display:none}.card.open .lessons{display:block}
+.les{display:block;width:100%;border:0;border-radius:14px;background:#efeeff;margin:8px 0 0;padding:12px 14px;text-align:right;font-family:inherit;font-size:18px;font-weight:700;color:#3a2a2a;cursor:pointer}
+.les small{display:block;font-size:14px;font-weight:600;color:#6d6a8a}.les.on{background:#7c6ff0;color:#fff}.les.on small{color:#e6e3ff}
+#bar{position:sticky;top:0;background:#fff7e0;border:3px solid #ffd84d;border-radius:18px;padding:10px 12px;margin:10px 0;display:none;z-index:5}
+#bar b{display:block;font-size:18px}audio{width:100%;margin-top:6px}
+.foot{text-align:center;color:#8a6d6d;font-size:14px;padding:16px}
+</style></head><body>
+<div class="top"><h1>شرح إضافي 🎓</h1><p>سادسة ابتدائي · تكنولوجيا المعلومات · الترم الأول · شرح أطول وأبسط</p></div>
+<div class="wrap"><div class="draft">مسودة للمراجعة فقط - مش منشورة ومش ظاهرة في الموقع</div>
+<div id="bar"><b id="nm"></b><audio id="au" controls preload="none"></audio></div>
+<div id="chapters"></div><div class="foot">الشرح بنفس ترتيب كتاب الوزارة بالظبط. الدرس بيتشغل على أجزاء ورا بعض.</div></div>
+<script>
+var DATA={"unit": "الوحدة", "chapters": [{"n": 1, "t": "دور تكنولوجيا المعلومات في حياتنا", "p": 8, "lessons": [{"id": "1-1", "t": "شبكات الكمبيوتر", "p": 8, "a": "xt6u1_l1_networks"}, {"id": "1-2", "t": "التكنولوجيا المستقبلية", "p": 11, "a": "xt6u1_l2_future_tech"}, {"id": "1-3", "t": "التكنولوجيا المتطورة لذوي الاحتياجات الخاصة", "p": 14, "a": "xt6u1_l3_special_needs"}, {"id": "1-4", "t": "أدوات البحث الرقمي", "p": 17, "a": "xt6u1_l4_search"}, {"id": "1-5", "t": "كيف تعمل أنظمة تشغيل الأجهزة", "p": 20, "a": "xt6u1_l5_os"}, {"id": "1-6", "t": "أنا مصمم مواقع إنترنت", "p": 24, "a": "xt6u1_l6_web_design"}], "open": null, "wrap": null}, {"n": 2, "t": "احتياطات الأمن والسلامة الرقمية", "p": 29, "lessons": [{"id": "2-1", "t": "عالم الألعاب الإلكترونية، متعة وأمان", "p": 29, "a": "xt6u2_l1_games"}, {"id": "2-2", "t": "حماية بياناتي الرقمية", "p": 34, "a": "xt6u2_l2_data_protection"}, {"id": "2-3", "t": "كن بطل الأمن السيبراني", "p": 38, "a": "xt6u2_l3_cybersecurity"}, {"id": "2-4", "t": "التداول المالي", "p": 43, "a": "xt6u2_l4_trading"}, {"id": "2-5", "t": "الحوسبة السحابية", "p": 48, "a": "xt6u2_l5_cloud"}, {"id": "2-6", "t": "تطبيقات التخزين السحابي", "p": 53, "a": "xt6u2_l6_cloud_storage"}], "open": null, "wrap": null}]};var PARTS={"xt6u1_l1_networks": ["xt6u1_l1_networks_part1", "xt6u1_l1_networks_part2"], "xt6u1_l2_future_tech": ["xt6u1_l2_future_tech_part1", "xt6u1_l2_future_tech_part2"], "xt6u1_l3_special_needs": ["xt6u1_l3_special_needs_part1", "xt6u1_l3_special_needs_part2"], "xt6u1_l4_search": ["xt6u1_l4_search_part1", "xt6u1_l4_search_part2"], "xt6u1_l5_os": ["xt6u1_l5_os_part1", "xt6u1_l5_os_part2"], "xt6u1_l6_web_design": ["xt6u1_l6_web_design_part1", "xt6u1_l6_web_design_part2"], "xt6u2_l1_games": ["xt6u2_l1_games_part1", "xt6u2_l1_games_part2"], "xt6u2_l2_data_protection": ["xt6u2_l2_data_protection_part1", "xt6u2_l2_data_protection_part2"], "xt6u2_l3_cybersecurity": ["xt6u2_l3_cybersecurity_part1", "xt6u2_l3_cybersecurity_part2"], "xt6u2_l4_trading": ["xt6u2_l4_trading_part1", "xt6u2_l4_trading_part2"], "xt6u2_l5_cloud": ["xt6u2_l5_cloud_part1", "xt6u2_l5_cloud_part2"], "xt6u2_l6_cloud_storage": ["xt6u2_l6_cloud_storage_part1", "xt6u2_l6_cloud_storage_part2"]};
+var au=document.getElementById('au'),bar=document.getElementById('bar'),nm=document.getElementById('nm'),q=[],qi=0,curBtn=null;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.appendChild(document.createTextNode(x));return e}
+var AR='٠١٢٣٤٥٦٧٨٩';function ad(n){return String(n).replace(/[0-9]/g,function(d){return AR.charAt(d)})}
+function load(){au.src='audio/'+q[qi]+'.mp3';nm.textContent=nm.getAttribute('data-t')+(q.length>1?' (الجزء '+ad(qi+1)+' من '+ad(q.length)+')':'');var p=au.play();if(p&&p.catch)p.catch(function(){})}
+function play(btn,key,title){var p=PARTS[key];if(!p)return;if(curBtn)curBtn.classList.remove('on');curBtn=btn;btn.classList.add('on');q=p;qi=0;bar.style.display='block';nm.setAttribute('data-t',title);load()}
+au.addEventListener('ended',function(){if(qi<q.length-1){qi++;load()}});
+var box=document.getElementById('chapters');
+DATA.chapters.forEach(function(c,i){var card=el('div','card'+(i===0?' open':''));var h=el('button','ch',DATA.unit+' '+ad(c.n)+': '+c.t);h.onclick=function(){card.classList.toggle('open')};card.appendChild(h);
+var ls=el('div','lessons');
+if(c.open){var ob=el('button','les','▶ مقدمة الوحدة');ob.onclick=function(){play(ob,c.open,'مقدمة الوحدة '+ad(c.n))};ls.appendChild(ob)}
+c.lessons.forEach(function(l){var b=el('button','les',l.id+'  '+l.t);b.appendChild(el('small','','صفحة '+ad(l.p)));b.onclick=function(){play(b,l.a,l.id+' '+l.t)};ls.appendChild(b)});
+if(c.wrap){var cb=el('button','les','▶ ختام الوحدة');cb.onclick=function(){play(cb,c.wrap,'ختام الوحدة '+ad(c.n))};ls.appendChild(cb)}
+card.appendChild(ls);box.appendChild(card)});
+</script></body></html>
